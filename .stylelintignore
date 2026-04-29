@@ -1,0 +1,35 @@
+# Directories
+.snowpack/
+.vscode/
+_build/
+_tscbuild/
+build/
+coverage/
+dist/
+logs/
+node_modules/
+public/
+tests_output/
+types/
+
+# Files
+**/*.code-workspace
+**/*.html
+**/*.js
+**/*.json
+**/*.jsx
+**/*.md
+**/*.mjs
+**/*.ts
+**/*.tsx
+**/*.txt
+.editorconfig
+.eslintignore
+.gitignore
+.prettierignore
+.stylelintignore
+package.json
+package-lock.json
+*.*
+!*.css
+!*.scss

@@ -1,0 +1,18 @@
+.app-header {
+   align-items: center;
+   background-color: var(--gray-20);
+   color: var(--white);
+   font-size: 28px;
+   padding: 20px;
+   z-index: 10;
+}
+
+.app-header_link {
+   font-size: 18px;
+}
+
+.app-header_link:hover:not(.active) {
+   color: var(--white);
+   font-size: 17px;
+   font-weight: normal;
+}

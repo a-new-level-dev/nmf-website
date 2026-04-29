@@ -1,0 +1,124 @@
+@font-face {
+   font-display: swap;
+   font-family: Lato;
+   font-style: normal;
+   font-weight: normal;
+   src: url('/fonts/Lato/Lato-Regular.ttf') format('truetype');
+}
+
+:root {
+   --primary: #f2c12a;
+   --secondary: #29b56a;
+
+   /* standard colors */
+   --black: #000000;
+   --white: #ffffff;
+
+   /* grays */
+   --gray-17: #171717;
+   --gray-20: #202020;
+   --gray-20-half: rgb(20 20 20 / 50%);
+   --gray-20-75: rgb(20 20 20 / 75%);
+   --gray-27: #272727;
+   --gray-33: #333333;
+   --gray-33-half: rgb(33 33 33 / 50%);
+   --gray-33-75: rgb(33 33 33 / 75%);
+   --gray-37: #373737;
+   --gray-37-half: rgb(37 37 37 / 50%);
+   --gray-37-75: rgb(37 37 37 / 75%);
+   --gray-3c: #3c3c3c;
+   --gray-77: #777777;
+   --gray-99: #999999;
+   --gray-aa: #aaaaaa;
+   --gray-af: #afafaf;
+   --gray-cc: #cccccc;
+}
+
+/* stylelint-disable selector-id-pattern */
+html,
+body,
+#__nuxt {
+   background-color: var(--gray-17);
+   color: var(--gray-cc);
+   font-family: Lato, sans-serif;
+   height: 100%;
+   margin: 0;
+   padding: 0;
+}
+/* stylelint-enable selector-id-pattern */
+
+main {
+   background-image: url('../imgs/wooden-fence-texture-dark.png');
+   background-repeat: no-repeat;
+   background-size: cover;
+   height: 100dvh;
+   margin: 0;
+   padding: 0;
+}
+
+.active {
+   color: var(--secondary);
+   font-weight: bold;
+   text-decoration: underline;
+}
+
+.attributes {
+   font-family: DevineItalic, serif;
+   font-size: 24px;
+   left: -34%;
+   top: -34px;
+}
+
+.disabled {
+   cursor: default;
+   pointer-events: none;
+}
+
+.hero-banner {
+   background-image: url('../imgs/hero-banner.png');
+   background-position-y: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+   height: 400px;
+   opacity: 100%;
+   width: 100%;
+}
+
+.hero-image {
+   border-radius: 50%;
+   left: 23%;
+   position: absolute;
+   top: 25%;
+   width: 300px;
+   z-index: 1;
+}
+
+.hero-name {
+   font-family: Lato, serif;
+   font-size: 128px;
+
+   /* font-style: italic; */
+}
+
+.main-quote {
+   font-family: Lato, sans-serif;
+   font-size: 34px;
+   font-style: italic;
+}
+
+.page-content {
+   min-height: 100%;
+   padding: 24px;
+   padding-bottom: 100px;
+}
+
+.quote-mark {
+   font-size: 48px;
+}
+
+@media screen and (orientation: landscape) {
+   .page-content {
+      margin: 0 auto;
+      max-width: 55%;
+   }
+}

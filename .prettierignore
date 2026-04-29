@@ -1,0 +1,28 @@
+# Directories
+_build/
+_tscbuild/
+.git/
+.idea/
+.vscode/
+@types/
+build/
+build-resources/
+coverage/
+dist/
+logs/
+node_modules/
+public/
+tests_output/
+
+# Files
+_reset.css
+.DS_store
+.editorconfig
+.eslintignore
+.gitignore
+.prettierignore
+.stylelintignore
+**/*.code-workspace
+**/*.txt
+package-lock.json
+tailwindcss-classnames.ts

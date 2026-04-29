@@ -1,0 +1,16 @@
+.app-footer {
+   background-color: var(--gray-27);
+   color: var(--white);
+   padding: 20px;
+}
+
+.app-footer_copyright {
+   font-size: 16px;
+}
+
+@media screen and (orientation: landscape) {
+   .app-footer_container {
+      margin: 0 auto;
+      max-width: 55%;
+   }
+}

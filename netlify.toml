@@ -1,7 +1,18 @@
+[build]
+base = "/"
+command = "yarn build"
+publish = "dist/"
+
+[dev]
+command = "yarn run dev"
+# TODO :: these ports are the "starting"/default ports for my projects
+# update these to be the correct ports when this template becomes a "real" project
+port = 9700       # Netlify Port
+targetPort = 3000 # Framework (e.g. Vite, Nuxt) Port
+
 [[redirects]]
-# update these to use the proper paths once I know which sub-domain/domain to use
+# TODO :: update these paths once I know the proper sub-domain/domain to use
 from = ""
 to = ""
 status = 301
 force = true
-
