@@ -23,7 +23,7 @@ const PACKAGE_ROOT: string = __dirname;
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
    compatibilityDate: '2025-07-01',
-   css: ['assets/styles/app.css', 'animate.css'],
+   css: ['assets/styles/css/app.css', 'animate.css'],
 
    devServer: {
       // this port is the "starting"/default port for my projects

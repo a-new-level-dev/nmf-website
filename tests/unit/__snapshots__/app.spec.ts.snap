@@ -8,11 +8,10 @@ exports[`Running unit tests for the \`App\` component: > General: > should rende
       <nav><a href="/" aria-disabled="true" class="mr-3 font-light text-primary app-header_link disabled">Home</a><a href="/page-1" aria-disabled="false" class="mr-3 font-light text-primary app-header_link">Page 1</a><a href="/page-2" aria-disabled="false" class="mr-3 font-light text-primary app-header_link">Page 2</a><a href="/page-3" aria-disabled="false" class="mr-3 font-light text-primary app-header_link">Page 3</a><a href="/contact" aria-disabled="false" class="mr-3 font-light text-primary app-header_link">Contact</a></nav>
     </section>
     <section class="flex flex-col items-center">
-      <div class="flex flex-col items-center">
-        <h1 class="mt-6 hero-name">Nuxt Template</h1>
-      </div>
-      <div class="flex flex-col items-start page-content">
-        <p>Add a description here.</p>
+      <div>
+        <h1>Coming Soon</h1>
+        <h2>A project from <a href="https://anl.netlify.com/">A New Level Media</a></h2>
+        <p>Client Site: Nemesis Fate Band</p>
       </div>
     </section>
     <section class="bottom-0 fixed left-0 w-full app-footer">
